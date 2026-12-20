@@ -1,8 +1,8 @@
-// Caught Red-Handed: The Guilty Cat.
+// Caught Red-Handed: The Guilty Cat, caught in the act.
 // Node standard library only: draws a 1024x1024 scene into an RGB
 // buffer and encodes it as PNG by hand (zlib deflate + CRC32).
 // Punchline: an orange cat sits far too neatly, one paw still wet
-// with coffee, while a trail of coffee paw prints leads from the
+// with coffee, while a trail of coffee paw prints leads straight from the
 // tipped mug straight to him. His caption insists he was asleep.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
